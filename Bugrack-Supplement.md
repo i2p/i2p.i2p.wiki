@@ -5,7 +5,7 @@ Given that the
 
 https://i2pgit.org/
 
-account initialization requires administrator approval, which is pending at the time of the writing of this text, and given that as of 2021_03_31 I have not been able to find any old fashioned email addresses, where to send the bug report, I add this page here. 
+account initialization requires administrator approval, which is pending at the time of the writing of this text, and given that as of 2021_03_31 I have not been able to find any GitHub issue trackers or old fashioned email addresses, where to send the bug report, I add this page here. 
 
 
 ## Bug Report: Release Tar-ball Version 0.9.49 Build Fails with adoptopenjdk.net OpejJ9 Java8
